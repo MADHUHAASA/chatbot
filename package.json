@@ -1,0 +1,15 @@
+{
+  "name": "smartbot",
+  "version": "1.0.0",
+  "description": "Chatbot using Gemini API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.10.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

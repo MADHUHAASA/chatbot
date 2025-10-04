@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e8e8fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-container {
+  width: 500px;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+#chat-box {
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.user, .bot {
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.user {
+  background: #d1e7dd;
+  text-align: right;
+}
+
+.bot {
+  background: #f8d7da;
+}
